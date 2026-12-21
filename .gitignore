@@ -1,0 +1,25 @@
+# Git metadata and local environments
+.git/
+.venv/
+backend/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Node / build output
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and runtime student data
+*.log
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
+
+# Local archives
+frontend.zip
